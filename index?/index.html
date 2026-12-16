@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LUXEVib</title><style>
+*{box-sizing:border-box;margin:0;user-select:none}body{background:#070b14;color:#fff;font-family:sans-serif;padding:12px 14px 80px}
+.bar{display:flex;align-items:center;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:22px}.logo span{color:#2f6bff}
+.pill{background:#0e1626;border-radius:20px;padding:6px 12px;font-weight:700;font-size:14px}
+.btn{background:#2f6bff;color:#fff;border:none;border-radius:20px;padding:8px 16px;font-weight:700;cursor:pointer}
+h2{margin:16px 0 10px;font-size:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.case{background:#0d1424;border-radius:18px;overflow:hidden;cursor:pointer;border:1px solid #1b2a47}
+.case .img{height:130px;display:flex;align-items:center;justify-content:center;font-size:60px;background:#111c33}
+.case .info{padding:10px}
+.case .name{font-weight:700;font-size:14px}
+.case .price{display:inline-block;background:#2f6bff;border-radius:14px;padding:5px 12px;font-weight:800;font-size:13px;margin-top:8px}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#0a1120;display:flex;gap:6px;padding:8px 10px 12px;border-top:1px solid #1b2a47;z-index:50}
+.nav button{flex:1;background:none;border:none;color:#6d7fa3;font-weight:600;font-size:13px;padding:10px 0;border-radius:14px;cursor:pointer}
+.nav button.on{background:#2f6bff;color:#fff}
+.mask{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:10px;z-index:100}
+.mask.on{display:flex}
+.modal{background:#0d1424;border-radius:24px;padding:14px;width:100%;max-width:390px;border:1px solid #1b2a47;max-height:92vh;overflow-y:auto}
+.modal h3{font-size:18px;text-align:center;margin-bottom:8px}
+.modal .pay{display:flex;gap:10px;margin-top:14px}
+.modal .pay button{flex:1;padding:12px;border-radius:14px;border:none;font-weight:700;cursor:pointer;background:#2f6bff;color:#fff}
+.modal .close{margin-top:10px;background:#16233c;color:#fff;border:none;padding:10px;border-radius:14px;width:100%;font-weight:700;cursor:pointer}
+.toast{position:fixed;top:70px;left:50%;transform:translateX(-50%);background:#2f6bff;padding:10px 20px;border-radius:14px;font-weight:700;font-size:14px;opacity:0;transition:.3s;pointer-events:none;z-index:200}
+.toast.on{opacity:1}
+.page{display:none}.page.on{display:block}
+.roulette-wrap{overflow:hidden;position:relative;margin:16px 0;height:80px;background:#070b14;border-radius:14px;border:1px solid #1b2a47}
+.roulette-wrap::after{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:#2f6bff;transform:translateX(-50%);z-index:5;box-shadow:0 0 10px #2f6bff}
+.roulette-track{display:flex;gap:8px;padding:8px;will-change:transform}
+.r-item{width:64px;height:64px;background:#111c33;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:34px;flex-shrink:0;border:1px solid #1b2a47}
+.upg-box{background:#0d1424;border:1px solid #1b2a47;border-radius:24px;padding:20px;text-align:center;margin-top:8px}
+.upg-mult{font-size:64px;font-weight:900;color:#2f6bff;margin:16px 0;transition:.15s;text-shadow:0 0 30px rgba(47,107,255,.5)}
+.upg-mult.spin{animation:spinU .4s infinite alternate}
+@keyframes spinU{from{transform:scale(.92);opacity:.7}to{transform:scale(1.08);opacity:1}}
+.upg-mult.win{color:#22c55e;animation:popW .5s}
+@keyframes popW{0%{transform:scale(1)}50%{transform:scale(1.4)}100%{transform:scale(1)}}
+.upg-btn{width:100%;padding:14px;border-radius:16px;border:none;background:#2f6bff;color:#fff;font-weight:800;font-size:16px;margin-top:8px;cursor:pointer}
+.upg-btn:disabled{opacity:.5}
+.upg-input{width:100%;padding:12px;border-radius:14px;border:1px solid #1b2a47;background:#070b14;color:#fff;font-size:15px;text-align:center;margin-bottom:8px;outline:none}
+.cow-screen{background:#0d1424;border:1px solid #1b2a47;border-radius:20px;overflow:hidden}
+.cow-t
